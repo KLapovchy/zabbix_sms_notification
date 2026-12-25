@@ -9,7 +9,7 @@ Skrypt korzysta z [Twilio](https://www.twilio.com), które pobiera opłatę za k
 ## Wymagania
 
 - Zabbix 6.0 LTS lub nowszy
-- Python 3.9 lub nowszy
+- Python 3.10 lub nowszy
 - konto Twilio z numerem, z którego można wysyłać SMS-y
 - dostęp serwera Zabbix do `api.twilio.com` (port 443)
 
