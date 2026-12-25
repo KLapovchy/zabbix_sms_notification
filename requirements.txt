@@ -1,3 +1,1 @@
-Zabbix version = 6.0 or higher
-python3
-twilio
+twilio>=9,<10
